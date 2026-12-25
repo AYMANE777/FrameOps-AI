@@ -11,7 +11,33 @@ FrameOps-AI combines research, story and scene planning, a Windows-first local d
 - Procedural illustration, WebGL animation adapters and FFmpeg assembly.
 - Local job state, bounded recovery, artifact review and approval invalidation.
 - Optional Telegram review and YouTube publishing. Publishing is disabled by default.
-- No model weights, user content, account details or runtime databases are included.
+- No model weights, private job data, account details or runtime databases are included. Only the selected demonstration media below is published.
+
+## Production output / proof of work
+
+These are actual output artifacts from the local FrameOps development pipeline, not mockups or stock footage. The original full-resolution videos are provided alongside lightweight, silent GIF previews.
+
+| **Mia — The Backward Clock** | **Noor — Actor Motion / Rig Test** |
+| :---: | :---: |
+| [![Animated Mia preview](docs/proof/mia-preview.gif)](docs/proof/Mia-Backward-Clock-Proof.mp4) | [![Animated Noor preview](docs/proof/noor-preview.gif)](docs/proof/Noor-Silent-Rig-Preview.mp4) |
+| [Watch full 1080p video (MP4)](docs/proof/Mia-Backward-Clock-Proof.mp4) | [Watch full rig motion (MP4)](docs/proof/Noor-Silent-Rig-Preview.mp4) |
+| Story-driven animated short · 12.81 s · 1080×1920 · 24 fps · narration and captions | Character rig preview · 4.00 s · 1080×1920 · 24 fps · silent |
+
+### Scene and mechanism validation
+
+<img src="docs/proof/mia-still-1.jpg" width="210" alt="Mia beside the clock in the rendered workshop"> <img src="docs/proof/mia-still-2.jpg" width="210" alt="Close-up of clock hands"> <img src="docs/proof/mia-still-4.jpg" width="210" alt="Exposed clock gear mechanism">
+
+Mia demonstrates story-specific character and environment design, camera framing, clock-hand motion, a mechanism reveal, and timed captions. The saved stream QC reported **passed**, 306 frames, 15 phrase cues, and approximately 14.7 ms audio/video duration difference. This is stream/timing evidence; visual fidelity and physical contact still require human review.
+
+[All five scene stills and subtitle file](docs/proof) · [Caption cues](docs/proof/mia-captions.srt) · [Verified media metadata](docs/proof/output-metadata.json)
+
+### Character consistency and motion
+
+![Noor rig expression and pose contact sheet](docs/proof/noor-contact-sheet.jpg)
+
+Noor demonstrates a consistent character across pose and expression changes, with a prop and a fixed environment. The original motion video and three inspection stills are included as evidence, rather than claiming an unevaluated animation benchmark.
+
+These samples were rendered in the original local development environment. Reproducing the optional renderer requires its separately authorized local dependencies (see setup below).
 
 ## Architecture
 

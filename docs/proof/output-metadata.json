@@ -1,0 +1,27 @@
+{
+  "Mia-Backward-Clock-Proof.mp4": {
+    "duration_seconds": 12.81,
+    "resolution": "1080x1920",
+    "fps": 24,
+    "video_codec": "H.264",
+    "audio_codec": "AAC mono 48 kHz",
+    "recorded_qc": {
+      "passed": true,
+      "method": "ffmpeg stream inspection",
+      "frames": 306,
+      "phrase_count": 15,
+      "drift_seconds": 0.01469,
+      "mean_db": -14.0,
+      "visual": "Frame bounds and shot contrast checked. Human review required for fidelity and contact."
+    },
+    "sha256": "6a6b263b185381b23532459cf8daee6bdb3e8e87e7930aa4e7cef57fa74381c3"
+  },
+  "Noor-Silent-Rig-Preview.mp4": {
+    "duration_seconds": 4.0,
+    "resolution": "1080x1920",
+    "fps": 24,
+    "video_codec": "H.264",
+    "audio": "none",
+    "sha256": "59039ece81fcc8f5223d7595f1ce4c249f39df41df601de16aabcf17fc7ae247"
+  }
+}
