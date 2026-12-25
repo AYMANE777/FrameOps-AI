@@ -45,3 +45,7 @@ graphify-out/
 *.7z
 *.tar
 *.gz
+
+# Only these explicitly approved public output demos
+!docs/proof/Mia-Backward-Clock-Proof.mp4
+!docs/proof/Noor-Silent-Rig-Preview.mp4
