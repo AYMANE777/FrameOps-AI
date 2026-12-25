@@ -1,0 +1,8 @@
+{
+  "species":["fox","rabbit","cat","robot","penguin","bear","owl"],
+  "world":["reef","forest","desert","snow","moon","city"],
+  "light":["sunrise","day","sunset","night"],
+  "prop":["star","orb","crystal","seed","lantern","heart"],
+  "action":["walk","run","jump","swim","reach","lift","release","dance","search"],
+  "camera":["orbit","push","pull","track","crane","low","portrait"]
+}

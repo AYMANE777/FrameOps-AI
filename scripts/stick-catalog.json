@@ -1,0 +1,36 @@
+{
+  "characters": {
+    "Eli": {"role": "artisan", "seed": 12, "description": "Mine worker in green cap"},
+    "Partner": {"role": "scholar", "seed": 19, "description": "Fellow miner with glasses"},
+    "Mara": {"role": "captain", "seed": 2472063742, "description": "Lighthouse keeper"}
+  },
+  "props": {
+    "shotgun": "Antique long firearm",
+    "rock": "Small portable mineral specimen",
+    "goldDust": "Fine grains of precious metal",
+    "wall": "Fixed rock face in the tunnel",
+    "lamp": "Handheld light source",
+    "fishingBoat": "Working vessel with nets",
+    "none": "No object involved",
+    "crate": "Wooden storage box used as cover"
+  },
+  "cameras": ["portrait", "track", "wide", "detail", "crane", "reveal", "orbit"],
+  "sets": {
+    "mine": {"cast": ["Eli", "Partner"], "style": "noir"},
+    "harbor": {"cast": ["Mara"], "style": "noir"}
+  },
+  "actions": {
+    "load": {"set": "mine", "prop": "shotgun", "extras": ["goldDust"], "cameras": ["track", "portrait"], "moods": ["focus", "intent"], "description": "Transfer mineral grains into the firearm"},
+    "aim": {"set": "mine", "prop": "shotgun", "extras": ["wall"], "cameras": ["wide", "track"], "moods": ["focus"], "description": "Orient the firearm toward the fixed rock face"},
+    "fire": {"set": "mine", "sound": {"at": 0.34, "decay": 10, "level": 0.44}, "prop": "shotgun", "extras": ["wall", "goldDust"], "cameras": ["wide"], "moods": ["focus"], "description": "Discharge the weapon with a burst of mineral particles against the wall"},
+    "stare": {"set": "mine", "prop": "rock", "cameras": ["portrait"], "moods": ["alarm"], "description": "Sustain surprised visual attention on a mineral specimen"},
+    "pickUp": {"set": "mine", "prop": "rock", "cameras": ["track", "portrait"], "moods": ["intent", "alarm"], "description": "Raise a loose specimen from its resting place by hand"},
+    "smile": {"set": "mine", "prop": "none", "cameras": ["portrait"], "moods": ["joy"], "description": "Express pleasure through facial movement"},
+    "hide": {"set": "mine", "prop": "shotgun", "cameras": ["track", "wide"], "moods": ["hopeful", "intent"], "extras": ["crate"], "description": "Move the firearm out of sight using the box as cover"},
+    "readyLamp": {"set": "harbor", "prop": "lamp", "cameras": ["portrait", "track"], "moods": ["hopeful", "intent"], "description": "Prepare the light for use"},
+    "liftLamp": {"set": "harbor", "prop": "lamp", "cameras": ["detail"], "moods": ["hopeful", "intent"], "description": "Move the light upward"},
+    "holdLamp": {"set": "harbor", "prop": "lamp", "cameras": ["wide", "crane"], "moods": ["hopeful", "intent"], "description": "Maintain the light overhead"},
+    "approachBoat": {"set": "harbor", "prop": "fishingBoat", "subject": false, "cameras": ["reveal", "wide"], "moods": ["none"], "description": "The vessel moves closer"},
+    "replyFlash": {"set": "harbor", "prop": "fishingBoat", "subject": false, "cameras": ["orbit", "detail"], "moods": ["none"], "description": "A vessel sends one light signal"}
+  }
+}

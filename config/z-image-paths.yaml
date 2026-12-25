@@ -1,0 +1,5 @@
+cartoon_z:
+  base_path: './models/z-image'
+  diffusion_models: .
+  text_encoders: .
+  vae: .

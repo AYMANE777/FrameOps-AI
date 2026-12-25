@@ -1,0 +1,2 @@
+FROM ../models/your-text-model.gguf
+PARAMETER num_ctx 2048

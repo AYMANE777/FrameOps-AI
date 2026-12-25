@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autonomous-content-system"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Local-first content production with human approval"
+
+[project.optional-dependencies]
+media = ["Pillow", "imageio-ffmpeg"]
+kokoro = ["kokoro-onnx", "soundfile"]
+youtube = ["google-api-python-client", "google-auth-oauthlib", "keyring"]
+
+[project.scripts]
+content-system = "content_system.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+content_system = ["*.ps1", "web/*"]
